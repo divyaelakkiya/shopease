@@ -19,7 +19,7 @@ function App() {
     <div style={{ padding: '20px', fontFamily: 'sans-serif' }}>
       {/* Navbar */}
       <header style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid #ccc', paddingBottom: '10px' }}>
-        <h1>ShopEase</h1>
+        <h1>Welcome to ShopEase</h1>
         <h2>Cart: {cart.length} items</h2>
       </header>
 
